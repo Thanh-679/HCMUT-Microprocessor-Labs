@@ -1,0 +1,2 @@
+timebase.c:12:6:Timebase_OnTick	4	static
+timebase.c:17:10:get_time	4	static

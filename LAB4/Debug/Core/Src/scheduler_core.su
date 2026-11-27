@@ -1,0 +1,13 @@
+scheduler_internal.h:34:23:SCH_TimeDue	16	static
+scheduler_internal.h:38:23:SCH_TimeBefore	16	static
+scheduler_internal.h:50:24:SCH_EnterCritical	16	static,ignoring_inline_asm
+scheduler_internal.h:56:20:SCH_ExitCritical	16	static,ignoring_inline_asm
+scheduler_core.c:10:13:SCH_ClearSlotLocked	24	static
+scheduler_core.c:23:6:SCH_Init	16	static
+scheduler_core.c:42:6:SCH_Update	16	static
+scheduler_core.c:54:10:SCH_GetTick	16	static
+scheduler_core.c:67:6:SCH_Dispatch_Tasks	48	static
+scheduler_core.c:137:13:SCH_UpdateDueHintLocked	16	static
+scheduler_core.c:151:10:SCH_Add_Task	56	static
+scheduler_core.c:229:9:SCH_Delete_Task	32	static
+scheduler_core.c:279:6:SCH_InsertSortedLocked	32	static
