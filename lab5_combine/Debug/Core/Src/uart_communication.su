@@ -1,0 +1,9 @@
+uart_communication.c:29:16:UART_Comm_ReadADC	24	static
+uart_communication.c:51:13:UART_Comm_SendError	24	static
+uart_communication.c:59:13:UART_Comm_SendSavedPacket	16	static
+uart_communication.c:83:6:UART_Comm_Init	16	static
+uart_communication.c:95:6:UART_Comm_OnCommand	24	static
+uart_communication.c:144:6:UART_Comm_Run	8	static
+uart_communication.c:155:6:uart_communication_fsm	8	static
+uart_communication.c:166:16:UART_Comm_GetState	4	static
+uart_communication.c:167:16:UART_Comm_GetLastError	4	static

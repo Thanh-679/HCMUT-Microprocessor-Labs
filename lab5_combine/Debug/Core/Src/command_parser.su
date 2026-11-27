@@ -1,0 +1,4 @@
+command_parser.c:28:13:parser_restart	16	static
+command_parser.c:42:13:parser_process_byte	16	static
+command_parser.c:134:6:command_parser_init	4	static
+command_parser.c:144:6:command_parser_fsm	16	static

@@ -1,0 +1,7 @@
+uart_rx.c:15:6:UART_RX_Init	8	static
+uart_rx.c:27:6:UART_RX_Run	24	static,ignoring_inline_asm
+uart_rx.c:40:6:HAL_UART_RxCpltCallback	16	static
+uart_rx.c:59:6:HAL_UART_ErrorCallback	16	static
+uart_rx.c:68:9:UART_RX_GetByte	32	static,ignoring_inline_asm
+uart_rx.c:91:9:UART_RX_GetCount	24	static,ignoring_inline_asm
+uart_rx.c:104:10:UART_RX_GetOverflowCount	24	static,ignoring_inline_asm
