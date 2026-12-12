@@ -1,0 +1,44 @@
+
+4
+code stm 
+/* USER CODE BEGIN PV */
+uint8_t count_pattern[10] = {
+    0x40, // 0
+    0x79, // 1
+    0x24, // 2
+    0x30, // 3
+    0x19, // 4
+    0x12, // 5
+    0x02, // 6
+    0x78, // 7
+    0x00, // 8
+    0x10  // 9
+};
+/* USER CODE END PV */
+
+/* Private function prototypes -----------------------------------------------*/
+void SystemClock_Config(void);
+static void MX_GPIO_Init(void);
+/* USER CODE BEGIN PFP */
+void displaySevenSegment(uint8_t pattern) {
+    for (int i = 0; i < 7; i++) {
+        if ((pattern >> i) & 0x01) {
+            HAL_GPIO_WritePin(GPIOB, (1 << i), GPIO_PIN_SET);   // Tắt 
+        } else {
+            HAL_GPIO_WritePin(GPIOB, (1 << i), GPIO_PIN_RESET); // Sáng 
+        }
+    }
+}
+/* USER CODE END PFP */
+
+…
+/* USER CODE BEGIN WHILE */
+  while (1)
+  {
+    /* USER CODE END WHILE */
+	  /* Vòng lặp đếm từ 0 đến 9 */
+	      for (int i = 0; i < 10; i++) {
+	          displaySevenSegment(count_pattern[i]); // Xuất số ra PB0-PB6
+	          HAL_Delay(1000);                      
+	      }
+
